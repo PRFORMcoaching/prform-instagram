@@ -2,7 +2,7 @@
   "date": "2026-12-13",
   "format": "carousel",
   "slides": [
-    {"type": "cover", "photo": "cover-lava.jpg", "eyebrow": "Ironman Lanzarote 2027", "headline": "Five ways to ruin your Lanzarote before the run starts.", "sub": "From a 2x winner of the race", "word": "Pacing"},
+    {"type": "cover", "photo": "cover-lava.jpg", "eyebrow": "Ironman Lanzarote 2027", "headline": "Five ways to ruin your Lanzarote before the run starts.", "sub": "From a 2x Ironman Lanzarote winner", "word": "Pacing"},
     {"type": "body", "number": 1, "headline": "Racing the first 40 km", "text": "You feel great, so you ride above plan. The cost shows up on the marathon.", "footer": "Five pacing mistakes at Lanzarote"},
     {"type": "body", "number": 2, "headline": "Chasing speed in the headwind", "text": "Speed drops, you push harder to get it back. Ride your power and let the speed be what it is.", "footer": "Five pacing mistakes at Lanzarote"},
     {"type": "body", "number": 3, "headline": "Attacking the climbs", "text": "Every surge over your limit is a match burned. Climb steady.", "footer": "Five pacing mistakes at Lanzarote"},
