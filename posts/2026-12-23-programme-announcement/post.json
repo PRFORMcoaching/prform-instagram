@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-23",
+  "format": "carousel",
+  "slides": [
+    {"type": "cover", "photo": "cover-lava.jpg", "eyebrow": "Ironman Lanzarote · 15 May 2027", "headline": "Twenty weeks. One race. The plan I would follow myself.", "sub": "PR.FORM Programme, Lanzarote edition", "word": "Lanzarote"},
+    {"type": "body", "number": 1, "headline": "One plan, set to your zones", "text": "A swim, bike and run test in week 3 sets your zones. We test again in week 10.", "footer": "PR.FORM Programme · Lanzarote edition"},
+    {"type": "body", "number": 2, "headline": "Twenty weeks in Coachbox", "text": "Every session is in your calendar, from 28 December to race day. 12 to 16 hours a week.", "footer": "PR.FORM Programme · Lanzarote edition"},
+    {"type": "body", "number": 3, "headline": "A message from me every week", "text": "What the week is for and what to watch. The plan is adjusted every week.", "footer": "PR.FORM Programme · Lanzarote edition"},
+    {"type": "body", "number": 4, "headline": "A live Q&A every month", "text": "Bring your questions. It is recorded if you can't be there.", "footer": "PR.FORM Programme · Lanzarote edition"},
+    {"type": "body", "number": 5, "headline": "Written for this course", "text": "For athletes registered for Ironman Lanzarote 2027. An animated course guide is included.", "footer": "PR.FORM Programme · Lanzarote edition"},
+    {"type": "close", "headline": "We start Monday 28 December.", "pill": "Link in bio", "text": "€395 for the full 20 weeks. You can join until 10 January.", "word": "Start"}
+  ]
+}
