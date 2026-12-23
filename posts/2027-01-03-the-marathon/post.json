@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-03",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-43.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "You can't fake the marathon.",
+   "sub": "How we train the run for Lanzarote",
+   "word": "42.2 km"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "One key run a week",
+   "text": "In week 4: about 13 km, with 3 × 3 km at the fat threshold.",
+   "footer": "How we train the marathon"
+  },
+  {
+   "type": "body",
+   "number": 2,
+   "headline": "A long run that is truly easy",
+   "text": "1 h 20 in week 4. Easy means easy.",
+   "footer": "How we train the marathon"
+  },
+  {
+   "type": "body",
+   "number": 3,
+   "headline": "An easy run after the swim",
+   "text": "45 minutes of easy running after 3,000 m in the pool.",
+   "footer": "How we train the marathon"
+  },
+  {
+   "type": "body",
+   "number": 4,
+   "headline": "Threshold running in the base",
+   "text": "Weeks 4 to 10, next to tempo on the bike and low-cadence strength.",
+   "footer": "How we train the marathon"
+  },
+  {
+   "type": "body",
+   "number": 5,
+   "headline": "On race day: start slower",
+   "text": "The first 10 km at 10 to 15 seconds per km slower than goal pace.",
+   "footer": "How we train the marathon"
+  },
+  {
+   "type": "close",
+   "headline": "7 days left to join.",
+   "pill": "Link in bio",
+   "text": "The 20 weeks to 15 May, set to your own zones. €395.",
+   "word": "42.2 km"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "date": "2027-01-09",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-15.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "Doors close tomorrow night.",
+   "sub": "PR.FORM Programme, Lanzarote edition",
+   "word": "Last call"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "Monday is test week",
+   "text": "Week 3 starts on 11 January. A swim, a bike and a run test set your zones.",
+   "footer": "PR.FORM Programme · Lanzarote edition"
+  },
+  {
+   "type": "body",
+   "number": 2,
+   "headline": "Then 17 weeks on your numbers",
+   "text": "Base, the Lanzarote block, peak and taper. Then 15 May.",
+   "footer": "PR.FORM Programme · Lanzarote edition"
+  },
+  {
+   "type": "close",
+   "headline": "Join today.",
+   "pill": "Link in bio",
+   "text": "€395 for the full edition. Enrolment closes on Sunday 10 January.",
+   "word": "Last call"
+  }
+ ]
+}

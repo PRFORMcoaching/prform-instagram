@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-05",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-17.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "Can I still join? Yes. Here is how it works.",
+   "sub": "Five questions I get about the programme",
+   "word": "Questions"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "Can I still join?",
+   "text": "Yes, until Sunday 10 January. You come in at the week the group is in.",
+   "footer": "Questions about joining"
+  },
+  {
+   "type": "body",
+   "number": 2,
+   "headline": "Did I miss anything?",
+   "text": "No. Weeks 1 and 2 are easy base weeks. The tests are in week 3.",
+   "footer": "Questions about joining"
+  },
+  {
+   "type": "body",
+   "number": 3,
+   "headline": "Is this personal coaching?",
+   "text": "No. Everyone follows the same plan, each in their own zones.",
+   "footer": "Questions about joining"
+  },
+  {
+   "type": "body",
+   "number": 4,
+   "headline": "What if I get sick?",
+   "text": "The programme tells you when to skip a session, when to repeat a week and when to rejoin.",
+   "footer": "Questions about joining"
+  },
+  {
+   "type": "body",
+   "number": 5,
+   "headline": "What do I need?",
+   "text": "A watch or bike computer that syncs with Coachbox, a pool and 12 to 16 hours a week.",
+   "footer": "Questions about joining"
+  },
+  {
+   "type": "close",
+   "headline": "5 days left to join.",
+   "pill": "Link in bio",
+   "text": "The 20 weeks to 15 May, set to your own zones. €395.",
+   "word": "Questions"
+  }
+ ]
+}

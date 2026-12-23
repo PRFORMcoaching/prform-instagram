@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-30",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-28.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "Your race power starts with one test.",
+   "sub": "The 20-minute bike test",
+   "word": "20 min"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "Twenty minutes, all out",
+   "text": "The hardest effort you can hold for the full 20 minutes.",
+   "footer": "The 20-minute bike test"
+  },
+  {
+   "type": "body",
+   "number": 2,
+   "headline": "Average power",
+   "text": "Your average power for the 20 minutes is your bike threshold power.",
+   "footer": "The 20-minute bike test"
+  },
+  {
+   "type": "body",
+   "number": 3,
+   "headline": "Average heart rate",
+   "text": "The same test gives your bike threshold heart rate, for training and racing without a power meter.",
+   "footer": "The 20-minute bike test"
+  },
+  {
+   "type": "body",
+   "number": 4,
+   "headline": "Then your race power",
+   "text": "Under 5 h 30 on the bike: 74 to 78% of threshold. 5 h 30 to 6 h 30: 70 to 74%. Over 6 h 30: 65 to 70%.",
+   "footer": "The 20-minute bike test"
+  },
+  {
+   "type": "body",
+   "number": 5,
+   "headline": "In the programme: week 3",
+   "text": "Together with a run test and a swim test. They set all your zones.",
+   "footer": "The 20-minute bike test"
+  },
+  {
+   "type": "close",
+   "headline": "Join until 10 January.",
+   "pill": "Link in bio",
+   "text": "Join now and you are in before test week. €395 for the full 20 weeks.",
+   "word": "20 min"
+  }
+ ]
+}

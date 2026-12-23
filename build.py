@@ -57,7 +57,7 @@ def body(s, n, total):
     return HEAD + f"""<div style="{BOX} background: #152637; color: #ffffff; padding: 72px 80px 80px; display: flex; flex-direction: column; justify-content: space-between">
 {top("logo-white.png", f"{n} / {total}", "#c9d5df")}
 <div style="display: flex; flex-direction: column; gap: 36px">
-<div style="font-size: 420px; line-height: 0.82; font-weight: 800; letter-spacing: -10px; color: #152637; -webkit-text-stroke: 8px #c5d877; paint-order: stroke fill">{e(str(s["number"]))}</div>
+<div style="font-size: {s.get("size", 420)}px; line-height: 0.82; font-weight: 800; letter-spacing: -10px; color: #152637; -webkit-text-stroke: 8px #c5d877; paint-order: stroke fill">{e(str(s["number"]))}</div>
 <h1 style="margin: 0; font-size: 100px; line-height: 0.96; font-weight: 800; letter-spacing: -3px; text-transform: uppercase">{e(s["headline"])}</h1>
 <p style="margin: 0; font-size: 44px; line-height: 1.3; font-weight: 400; color: #c9d5df; max-width: 880px; text-wrap: balance">{e(s["text"])}</p>
 </div>

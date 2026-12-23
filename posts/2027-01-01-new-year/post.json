@@ -1,0 +1,28 @@
+{
+ "date": "2027-01-01",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-16.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "Nineteen weeks to Puerto del Carmen.",
+   "sub": "Where do you want to be on 15 May?",
+   "word": "2027"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "The group is in week 1",
+   "text": "Easy base weeks to settle in. Join now and you come in at the week the group is in.",
+   "footer": "PR.FORM Programme · Lanzarote edition"
+  },
+  {
+   "type": "close",
+   "headline": "Join until 10 January.",
+   "pill": "Link in bio",
+   "text": "€395 for the full 20 weeks, to race day.",
+   "word": "2027"
+  }
+ ]
+}

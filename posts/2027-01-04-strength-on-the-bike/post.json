@@ -1,0 +1,49 @@
+{
+ "date": "2027-01-04",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-26.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "I don't send my athletes to the gym.",
+   "sub": "This is what we do instead",
+   "word": "Torque"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "Strength on the bike",
+   "text": "Low cadence, big gear. That is the strength work in this plan.",
+   "footer": "Strength on the bike"
+  },
+  {
+   "type": "body",
+   "number": 2,
+   "headline": "Six short efforts",
+   "text": "In week 4: six short strength efforts in a big gear, inside an endurance ride.",
+   "footer": "Strength on the bike"
+  },
+  {
+   "type": "body",
+   "number": 3,
+   "headline": "Because of 2,500 m of climbing",
+   "text": "The hardest climbs come after 90 km: Los Valles, Haría and Mirador del Río.",
+   "footer": "Strength on the bike"
+  },
+  {
+   "type": "body",
+   "number": 4,
+   "headline": "Then the long climbs",
+   "text": "Weeks 11 to 14: long climbs at Ironman power and steady riding into the wind.",
+   "footer": "Strength on the bike"
+  },
+  {
+   "type": "close",
+   "headline": "6 days left to join.",
+   "pill": "Link in bio",
+   "text": "The 20 weeks to 15 May, set to your own zones. €395.",
+   "word": "Torque"
+  }
+ ]
+}

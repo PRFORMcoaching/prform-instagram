@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-29",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-23.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "One plan. Your zones. Here is how that works.",
+   "sub": "PR.FORM Programme, Lanzarote edition",
+   "word": "Zones"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "Everyone gets the same plan",
+   "text": "The same sessions for the whole group. What differs is the number you ride, run and swim at.",
+   "footer": "One plan, your zones"
+  },
+  {
+   "type": "body",
+   "number": 2,
+   "headline": "Three tests in week 3",
+   "text": "A swim test, a bike test and a run test. They set your zones.",
+   "footer": "One plan, your zones"
+  },
+  {
+   "type": "body",
+   "number": 3,
+   "headline": "From week 4: your numbers",
+   "text": "Week 4 is the first full week on your own zones.",
+   "footer": "One plan, your zones"
+  },
+  {
+   "type": "body",
+   "number": 4,
+   "headline": "We test again in week 10",
+   "text": "A re-test, so the zones you train on are still yours.",
+   "footer": "One plan, your zones"
+  },
+  {
+   "type": "body",
+   "number": 5,
+   "headline": "No power meter?",
+   "text": "A power meter helps but is not required. You can train by heart rate.",
+   "footer": "One plan, your zones"
+  },
+  {
+   "type": "close",
+   "headline": "Join until 10 January.",
+   "pill": "Link in bio",
+   "text": "Join now and you are in before test week. €395 for the full 20 weeks.",
+   "word": "Zones"
+  }
+ ]
+}

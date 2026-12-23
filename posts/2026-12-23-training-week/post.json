@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-23",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-11.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "This is what a week looks like when Lanzarote is the goal.",
+   "sub": "Week 4 of 20 · 12 hours 25",
+   "word": "Week 4"
+  },
+  {
+   "type": "body",
+   "number": "Tue",
+   "headline": "Swim and key bike session",
+   "text": "3,000 m in the water. On the bike two pyramids at the fat threshold: 3, 5, 7, 5 and 3 minutes.",
+   "footer": "A week from the plan · week 4 of 20",
+   "size": 300
+  },
+  {
+   "type": "body",
+   "number": "Wed",
+   "headline": "Key run session",
+   "text": "About 13 km, with 3 × 3 km at the fat threshold.",
+   "footer": "A week from the plan · week 4 of 20",
+   "size": 300
+  },
+  {
+   "type": "body",
+   "number": "Thu",
+   "headline": "Extensive ride",
+   "text": "Endurance zone, with six short strength efforts in a big gear.",
+   "footer": "A week from the plan · week 4 of 20",
+   "size": 300
+  },
+  {
+   "type": "body",
+   "number": "Fri",
+   "headline": "Swim and easy run",
+   "text": "3,000 m of technique and tempo. Then 45 minutes of easy running.",
+   "footer": "A week from the plan · week 4 of 20",
+   "size": 300
+  },
+  {
+   "type": "body",
+   "number": "Sat",
+   "headline": "Long ride",
+   "text": "Three hours. Climbs up to the fat threshold, everything else easy.",
+   "footer": "A week from the plan · week 4 of 20",
+   "size": 300
+  },
+  {
+   "type": "body",
+   "number": "Sun",
+   "headline": "Long run and long swim",
+   "text": "1 h 20 of truly easy running. A 3,000 m endurance swim.",
+   "footer": "A week from the plan · week 4 of 20",
+   "size": 300
+  },
+  {
+   "type": "close",
+   "headline": "Monday is rest.",
+   "pill": "Link in bio",
+   "text": "You choose your rest day and the day of your long ride. We start 28 December.",
+   "word": "Week 4"
+  }
+ ]
+}

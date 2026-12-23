@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-27",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-14.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "Tomorrow we start. Twenty weeks to 15 May.",
+   "sub": "PR.FORM Programme, Lanzarote edition",
+   "word": "Tomorrow"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "Two easy weeks first",
+   "text": "Weeks 1 and 2 are easy base weeks to settle in. The tests come in week 3.",
+   "footer": "PR.FORM Programme · Lanzarote edition"
+  },
+  {
+   "type": "close",
+   "headline": "Join now.",
+   "pill": "Link in bio",
+   "text": "€395 for the full 20 weeks. You can join until 10 January.",
+   "word": "Tomorrow"
+  }
+ ]
+}

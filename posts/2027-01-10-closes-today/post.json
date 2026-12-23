@@ -1,0 +1,28 @@
+{
+ "date": "2027-01-10",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-13.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "Last day. Tonight the Lanzarote group is final.",
+   "sub": "PR.FORM Programme, Lanzarote edition",
+   "word": "Today"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "Tomorrow: test week",
+   "text": "Swim, bike and run tests set your zones for the weeks to 15 May.",
+   "footer": "PR.FORM Programme · Lanzarote edition"
+  },
+  {
+   "type": "close",
+   "headline": "Join today.",
+   "pill": "Link in bio",
+   "text": "€395 for the full edition. Today is the last day to join.",
+   "word": "Today"
+  }
+ ]
+}

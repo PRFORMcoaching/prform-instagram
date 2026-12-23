@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-26",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-22.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "This programme is not for everyone. Here is who it is for.",
+   "sub": "PR.FORM Programme, Lanzarote edition",
+   "word": "For you?"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "You race Lanzarote on 15 May",
+   "text": "The plan is written for this course and for athletes who are already registered.",
+   "footer": "Who the programme is for"
+  },
+  {
+   "type": "body",
+   "number": 2,
+   "headline": "You have 12 to 16 hours a week",
+   "text": "The plan builds from 12 to 16 hours, with an easier week every few weeks.",
+   "footer": "Who the programme is for"
+  },
+  {
+   "type": "body",
+   "number": 3,
+   "headline": "You have a pool and a watch",
+   "text": "A watch or bike computer that syncs with Coachbox. A power meter helps but is not required.",
+   "footer": "Who the programme is for"
+  },
+  {
+   "type": "body",
+   "number": 4,
+   "headline": "You want a plan, not a private coach",
+   "text": "Everyone follows the same plan, each in their own zones. Questions are answered for the whole group.",
+   "footer": "Who the programme is for"
+  },
+  {
+   "type": "body",
+   "number": 5,
+   "headline": "You are fine with English",
+   "text": "The plan, the weekly messages and the Q&A are in English.",
+   "footer": "Who the programme is for"
+  },
+  {
+   "type": "close",
+   "headline": "We start Monday.",
+   "pill": "Link in bio",
+   "text": "€395 for the full 20 weeks. You can join until 10 January.",
+   "word": "Monday"
+  }
+ ]
+}

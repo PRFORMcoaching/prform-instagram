@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-02",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-21.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "Your speed means nothing on this course.",
+   "sub": "Here is what to watch instead",
+   "word": "Wind"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "22 km/h can be perfect",
+   "text": "Into the wind you can ride 22 km/h and be working exactly right.",
+   "footer": "Riding the wind at Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 2,
+   "headline": "50 km/h can be recovery",
+   "text": "With the wind behind you can ride 50 and be recovering.",
+   "footer": "Riding the wind at Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 3,
+   "headline": "One number. All day.",
+   "text": "Pace on power or heart rate, never on speed.",
+   "footer": "Riding the wind at Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 4,
+   "headline": "First 40 km: too easy",
+   "text": "Ride 3% under race power. People pass you. Let them.",
+   "footer": "Riding the wind at Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 5,
+   "headline": "On the climbs: a cap",
+   "text": "At most 85% of your threshold power. Stretch your back as much as you can.",
+   "footer": "Riding the wind at Lanzarote"
+  },
+  {
+   "type": "close",
+   "headline": "8 days left to join.",
+   "pill": "Link in bio",
+   "text": "The 20 weeks to 15 May, set to your own zones. €395.",
+   "word": "Wind"
+  }
+ ]
+}

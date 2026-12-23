@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-28",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-12.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "Day 1. Twenty weeks to Puerto del Carmen.",
+   "sub": "This is how the plan builds",
+   "word": "Day 1"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "Start-up",
+   "text": "Weeks 1 and 2. Easy base weeks to settle in.",
+   "footer": "The 20 weeks to Ironman Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 2,
+   "headline": "Test",
+   "text": "Week 3. Swim, bike and run tests set your zones.",
+   "footer": "The 20 weeks to Ironman Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 3,
+   "headline": "Base",
+   "text": "Weeks 4 to 10. Tempo on the bike, threshold running, low-cadence strength.",
+   "footer": "The 20 weeks to Ironman Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 4,
+   "headline": "Lanzarote",
+   "text": "Weeks 11 to 14. Long climbs at Ironman power and steady riding into the wind.",
+   "footer": "The 20 weeks to Ironman Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 5,
+   "headline": "Peak",
+   "text": "Weeks 15 to 17. A race simulation and race nutrition practice.",
+   "footer": "The 20 weeks to Ironman Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 6,
+   "headline": "Taper and race",
+   "text": "Weeks 18 to 20. Volume down, sharpness up, then 15 May.",
+   "footer": "The 20 weeks to Ironman Lanzarote"
+  },
+  {
+   "type": "close",
+   "headline": "Join until 10 January.",
+   "pill": "Link in bio",
+   "text": "You come in at the week the group is in. €395 for the full 20 weeks.",
+   "word": "Day 1"
+  }
+ ]
+}

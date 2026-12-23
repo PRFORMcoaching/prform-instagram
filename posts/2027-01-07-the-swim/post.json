@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-07",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-10.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "Three swims a week. Here is why.",
+   "sub": "3.8 km in the sea off Puerto del Carmen",
+   "word": "3.8 km"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "The day starts in the sea",
+   "text": "3.8 km off Puerto del Carmen. Two laps, with a short beach run in between.",
+   "footer": "The swim at Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 2,
+   "headline": "Three sessions a week",
+   "text": "In week 4 each one is 3,000 m.",
+   "footer": "The swim at Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 3,
+   "headline": "Technique, tempo, endurance",
+   "text": "One swim with the key bike session, one for technique and tempo, one long endurance swim.",
+   "footer": "The swim at Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 4,
+   "headline": "Race day: first 400 m controlled",
+   "text": "Be in your rhythm within 200 m.",
+   "footer": "The swim at Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 5,
+   "headline": "Come out of the water calm",
+   "text": "The race starts on the bike, and for most of you it starts after km 90.",
+   "footer": "The swim at Lanzarote"
+  },
+  {
+   "type": "close",
+   "headline": "3 days left to join.",
+   "pill": "Link in bio",
+   "text": "The 20 weeks to 15 May, set to your own zones. €395.",
+   "word": "3.8 km"
+  }
+ ]
+}
