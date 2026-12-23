@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-25",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-18.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "The three places where people lose Lanzarote.",
+   "sub": "180 km · about 2,500 m of climbing",
+   "word": "180 km"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "Km 0 to 34: to Timanfaya",
+   "text": "Fresh legs and a headwind. Stay under race power and stay aero.",
+   "footer": "Where people lose Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 2,
+   "headline": "Km 92 to 97: above Los Valles",
+   "text": "The climb to 587 m. Ride at your cap of 85% of threshold power, no higher.",
+   "footer": "Where people lose Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 3,
+   "headline": "Km 111 to 180: after Mirador",
+   "text": "It looks like a descent, but about 800 m of climbing is left. Eat and drink for the run.",
+   "footer": "Where people lose Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 4,
+   "headline": "Plan for a longer bike split",
+   "text": "40 to 60 minutes longer than on a flat Ironman course, depending on your level.",
+   "footer": "Where people lose Lanzarote"
+  },
+  {
+   "type": "close",
+   "headline": "We start Monday.",
+   "pill": "Link in bio",
+   "text": "€395 for the full 20 weeks. You can join until 10 January.",
+   "word": "180 km"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-24",
+ "format": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "cover-27.jpg",
+   "eyebrow": "Ironman Lanzarote · 15 May 2027",
+   "headline": "Eat on the clock, not on feel.",
+   "sub": "Fuelling for Ironman Lanzarote",
+   "word": "Fuel"
+  },
+  {
+   "type": "body",
+   "number": 1,
+   "headline": "The wind hides the sweat",
+   "text": "Your hands stay on the bars and you feel fine until you are not. Set an alarm and follow it.",
+   "footer": "Fuelling for Ironman Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 2,
+   "headline": "Bike: 1.4 g per kg an hour",
+   "text": "Carbohydrate, at least 90 g and at most 120 g. With 750 ml of fluid.",
+   "footer": "Fuelling for Ironman Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 3,
+   "headline": "Run: 1.0 g per kg an hour",
+   "text": "At least 60 g and at most 90 g. Drink at every aid station.",
+   "footer": "Fuelling for Ironman Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 4,
+   "headline": "Something every 15 minutes",
+   "text": "As a glucose and fructose mix.",
+   "footer": "Fuelling for Ironman Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 5,
+   "headline": "Train it in your long rides",
+   "text": "Build the amount up: 10 g an hour more every two weeks.",
+   "footer": "Fuelling for Ironman Lanzarote"
+  },
+  {
+   "type": "body",
+   "number": 6,
+   "headline": "Nothing new on race day",
+   "text": "Check the drink on the course and train with it.",
+   "footer": "Fuelling for Ironman Lanzarote"
+  },
+  {
+   "type": "close",
+   "headline": "We start Monday.",
+   "pill": "Link in bio",
+   "text": "€395 for the full 20 weeks. You can join until 10 January.",
+   "word": "Fuel"
+  }
+ ]
+}
